@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://172.31.25.179:5432/hppsy
+    username: marc
+    password: a5r8ZFgRuMM0ckHJM91Dzmd8EAxk0gVapaFxPgX6w2PEcH5n
+    hikari:
+      connection-test-query: SELECT 1
+  jpa:
+    open-in-view: false
+
+management:
+  endpoints:
+    web.exposure.include: health,info
+  endpoint.health.show-details: always
